@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metaphor-First Naming"
+  short_description: "Name products through behaviorally faithful metaphors"
+  default_prompt: "Use $metaphor-first-naming to develop an abstract, memorable bilingual name for this product."
